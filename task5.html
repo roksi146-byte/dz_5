@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+<body>
+   <header>
+        <div class="logo">МойСайт</div>
+        
+        <!-- Бургер-меню с выпадающим списком -->
+        <div class="burger-menu-container">
+            <div class="burger-icon" onclick="toggleMenu()">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+            <div class="menu-content" id="menu">
+                <ul>
+                    <li><a href="#home" onclick="toggleMenu()">Главная</a></li>
+                    <li><a href="#about" onclick="toggleMenu()">О нас</a></li>
+                    <li><a href="#services" onclick="toggleMenu()">Услуги</a></li>
+                    <li><a href="#contact" onclick="toggleMenu()">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <h1>Добро пожаловать!</h1>
+        <p>Это простой сайт c бургер-меню и одним блоком контента. На мобильных устройствах меню сворачивается в бургер-иконку.</p>
+        <p>Простой и понятный дизайн без лишних элементов.</p>
+        </main>
+ 
+     <script src="index.js"></script>
+</body>
+</html>
